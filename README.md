@@ -36,7 +36,7 @@ Built as part of my experimentation in combining IoT systems with web technologi
 ---
 
 ## 🔗 Links
-- 🌐 Portfolio: https://wizzbot-offi.vercel.app/
+- 🌐 Portfolio: https://wizzlabs.pages.dev/
 - 💻 Repository: https://github.com/WizzLabs/WizzBotv2
 ---
 
